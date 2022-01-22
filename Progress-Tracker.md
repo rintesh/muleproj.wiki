@@ -12,3 +12,6 @@ Added
 
 - ## implementation
 - ## global
+
+Added 
+- Database config
