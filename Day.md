@@ -2,7 +2,7 @@ Welcome to the muleproj wiki!
 
 # Configuration XML files
 
-## - interface
+- ##  interface
 
 Added 
 - scheduler
